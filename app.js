@@ -1,0 +1,110 @@
+/* Japan Adviser shared script */
+const TN={"months":[["1월","겨울 한가운데. 홋카이도는 눈, 규슈·오키나와는 비교적 온화해요.",["홋카이도 스키·설경","오키나와 따뜻한 겨울","신년 첫 참배(1월 초)"],["hokkaido","okinawa","kyushu"]],["2월","눈축제 시즌. 항공권이 비교적 저렴한 달이에요.",["삿포로 눈축제(2월 초)","오타루 눈빛 거리","시라카와고 설경"],["hokkaido","nagoya","kyushu"]],["3월","하순부터 벚꽃이 남쪽에서 올라와요.",["후쿠오카·도쿄 벚꽃(하순)","졸업·봄방학 혼잡","매화 명소"],["kyushu","tokyo","kansai"]],["4월","벚꽃 절정. 숙소는 일찍 예약하세요.",["교토·도쿄 벚꽃(초순)","후지산과 벚꽃","골든위크(말일~) 혼잡"],["kansai","tokyo","hokuriku"]],["5월","신록이 좋은 달. 골든위크(초순)는 피하세요.",["홋카이도 벚꽃(초순)","하코네·가마쿠라 산책","교토 아오이마쓰리"],["tokyo","hokkaido","shikoku"]],["6월","장마철. 실내 위주로 짜고 수국 명소를 노리세요.",["가마쿠라 수국","홋카이도는 장마가 거의 없음","오키나와 장마 끝(하순)"],["hokkaido","tokyo","okinawa"]],["7월","본격 여름. 교토 기온마쓰리가 한 달 내내 열려요.",["교토 기온마쓰리","후라노 라벤더","오키나와 바다"],["kansai","hokkaido","okinawa"]],["8월","불꽃놀이와 오봉 연휴. 무덥고 붐벼요.",["각지 불꽃놀이","오봉(중순) 이동 혼잡","홋카이도 피서"],["hokkaido","okinawa","tokyo"]],["9월","태풍 시즌이에요. 여행자보험을 꼭 챙기세요.",["늦여름 오키나와","실버위크 연휴","달맞이 행사"],["tokyo","kansai","hiroshima"]],["10월","선선해져 걷기 좋아요. 홋카이도부터 단풍이 시작돼요.",["홋카이도 단풍","할로윈 시부야","가을 미식"],["hokkaido","tokyo","nagoya"]],["11월","교토·도쿄 단풍. 하순이 절정인 해가 많아요.",["교토 단풍 절정(하순)","일루미네이션 시작","면세 환급 새 방식 적용"],["kansai","tokyo","hiroshima"]],["12월","일루미네이션과 연말 쇼핑. 29일 무렵부터 쉬는 곳이 있어요.",["도쿄 일루미네이션","삿포로 화이트 일루미네이션","가나자와 대게 철"],["tokyo","hokkaido","hokuriku"]]],"R":{"tokyo":{"n":"도쿄권","fly":"약 2시간 20분"},"kansai":{"n":"오사카·교토","fly":"약 1시간 50분"},"kyushu":{"n":"후쿠오카·규슈","fly":"약 1시간 20분"},"hokkaido":{"n":"홋카이도","fly":"약 2시간 50분"},"okinawa":{"n":"오키나와","fly":"약 2시간 20분"},"nagoya":{"n":"나고야·다카야마","fly":"약 2시간"},"hiroshima":{"n":"히로시마","fly":"약 1시간 30분"},"hokuriku":{"n":"가나자와","fly":"약 1시간 50분"},"shikoku":{"n":"시코쿠","fly":"약 1시간 40분"}},"REC":{"tokyo":{"t":["도쿄 디즈니 리조트 입장권","디즈니랜드·디즈니씨 날짜 지정 티켓","Tokyo Disney Resort"],"h":["호텔 그레이서리 신주쿠","가부키초, 고질라 헤드 호텔","Hotel Gracery Shinjuku","https://kr.trip.com/hotels/list?city=228&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","도쿄"]},"kansai":{"t":["유니버설 스튜디오 재팬 입장권","슈퍼 닌텐도 월드·해리포터, 익스프레스 패스 별도","Universal Studios Japan"],"h":["크로스 호텔 오사카","도톤보리 바로 옆","Cross Hotel Osaka","https://kr.trip.com/hotels/list?city=219&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","오사카"]},"kyushu":{"t":["유후인·히타·다자이후 버스투어 (인디고트래블)","후기 7,720개 · 평점 5.0 · A/B 코스","https://myrealt.rip/1BoU308"],"h":["도미인 프리미엄 하카타 캐널시티 마에","천연온천 대욕장, 나카스 도보","Dormy Inn Premium Hakata Canal City","https://kr.trip.com/hotels/list?city=248&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","후쿠오카"]},"hokkaido":{"t":["비에이·후라노 당일 투어","삿포로 출발, 청의 호수·설원","Biei Furano tour"],"h":["JR 타워 호텔 닛코 삿포로","삿포로역 직결, 고층 전망","JR Tower Hotel Nikko Sapporo","https://kr.trip.com/hotels/list?city=641&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","삿포로"]},"okinawa":{"t":["추라우미 수족관 입장권","고래상어 대수조","Okinawa Churaumi Aquarium"],"h":["힐튼 오키나와 차탄 리조트","아메리칸 빌리지 앞 바다","Hilton Okinawa Chatan Resort","https://kr.trip.com/hotels/list?city=92573&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","나하"]},"nagoya":{"t":["시라카와고·다카야마 버스투어","나고야 출발 당일","Shirakawago Takayama tour"],"h":["나고야 메리어트 아소시아","나고야역 바로 위","Nagoya Marriott Associa","https://kr.trip.com/hotels/list?city=360&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","나고야"]},"hiroshima":{"t":["미야지마 페리·투어","이쓰쿠시마 신사, 로프웨이","Miyajima tour"],"h":["셰라톤 그랜드 히로시마","히로시마역 직결","Sheraton Grand Hiroshima","https://kr.trip.com/hotels/list?city=262&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","히로시마"]},"hokuriku":{"t":["다테야마 구로베 알펜루트","봄 설벽 버스투어","Tateyama Kurobe Alpine Route"],"h":["하이엇 센트릭 가나자와","가나자와역 서쪽 출구","Hyatt Centric Kanazawa","https://kr.trip.com/hotels/list?city=3663&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","가나자와"]},"shikoku":{"t":["나오시마 페리·미술관","지중미술관은 사전 예약제","Naoshima"],"h":["도고온천 료칸","온천가 산책","Dogo Onsen ryokan","https://kr.trip.com/hotels/list?city=1698&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","마쓰야마"]}},"fares":[["도쿄–교토 (히카리)",14170],["도쿄–신오사카 (히카리)",14720],["도쿄–히로시마 (히카리)",19760],["신오사카–히로시마",10790],["히로시마–하카타",9310],["도쿄–센다이",11410],["도쿄–가나자와",14380],["교토–나라 (JR)",720],["공항 연결 (나리타 익스프레스 등)",3000]],"items":["여권 유효기간 확인 (무비자 최대 90일 체류)","Visit Japan Web 입국 정보 등록","항공권 발권 (출국세 포함 총액 확인)","숙소 예약","eSIM 또는 포켓와이파이","여행자보험","교통 IC카드 (모바일 Suica 등) 준비","엔화 현금 + 해외결제 카드","110V 돼지코 어댑터","렌터카면 국제운전면허증","면세 쇼핑 시 여권 지참","긴급 연락처 저장 (아래)"]};
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const TP=u=>u+(u.includes('?')?'&':'?')+'Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077';
+const KL=q=>/car rental/i.test(q)?TP('https://kr.trip.com/carhire/'):/airport transfer/i.test(q)?TP('https://kr.trip.com/airport-transfers/'):/yufuin ryokan/i.test(q)?TP('https://kr.trip.com/hotels/list?city=62275'):/ryokan/i.test(q)?TP('https://kr.trip.com/hotels/'):TP('https://kr.trip.com/things-to-do/list?keyword='+encodeURIComponent(q));
+const BK=q=>'https://www.booking.com/searchresults.ko.html?ss='+encodeURIComponent(q);
+
+/* table labels on phones */
+for(const c of $$('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+
+/* hero */
+const hero=$('#heroSvg');
+function drawHero(){if(!hero||!hero.clientWidth)return;const W=hero.clientWidth,H=hero.clientHeight;let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+  let g=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26337f"/><stop offset="1" stop-color="#8d9be6"/></linearGradient><linearGradient id="snow" x1="0" y1="0" x2="1" y2="0"><stop offset=".5" stop-color="#fff"/><stop offset=".5" stop-color="#e9e3f2"/></linearGradient></defs><rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="${W*.78}" cy="${H*.32}" r="${Math.min(W,H)*.16}" fill="#ffd43b"/>`;
+  const fx=W*.42,fb=H*.78,fw=Math.max(W*.62,420),fh=H*.62;
+  g+=`<path d="M${fx-fw/2} ${fb} L${fx-fw*.07} ${fb-fh} Q${fx} ${fb-fh-8} ${fx+fw*.07} ${fb-fh} L${fx+fw/2} ${fb} Z" fill="#3b4796"/><path d="M${fx-fw/2} ${fb} L${fx} ${fb-fh-4} L${fx+fw/2} ${fb} Z" fill="#2a3478" opacity=".55"/>`;
+  g+=`<path d="M${fx-fw*.07} ${fb-fh} Q${fx} ${fb-fh-8} ${fx+fw*.07} ${fb-fh} L${fx+fw*.17} ${fb-fh*.68} L${fx+fw*.1} ${fb-fh*.72} L${fx+fw*.04} ${fb-fh*.64} L${fx-fw*.03} ${fb-fh*.73} L${fx-fw*.1} ${fb-fh*.66} L${fx-fw*.17} ${fb-fh*.68} Z" fill="url(#snow)"/>`;
+  for(let i=0;i<Math.ceil(W/38);i++){const x=i*38+r()*20,h=26+r()*30;g+=`<path d="M${x} ${fb+4} l14 ${-h} l14 ${h}z" fill="#1d5a63" opacity="${.75+r()*.25}"/>`}
+  const px=W*.13,pb=fb+6,pw=Math.min(90,W*.14);
+  for(let i=0;i<5;i++){const y=pb-i*pw*.42,w=pw*(1-i*.12);g+=`<rect x="${px-w*.32}" y="${y-pw*.3}" width="${w*.64}" height="${pw*.3}" fill="#ffd43b"/><path d="M${px-w/2} ${y-pw*.28} Q${px} ${y-pw*.42} ${px+w/2} ${y-pw*.28} L${px+w*.4} ${y-pw*.2} L${px-w*.4} ${y-pw*.2}Z" fill="#141a3d"/>`}
+  g+=`<rect x="${px-2}" y="${pb-5*pw*.42-pw*.4}" width="4" height="${pw*.4}" fill="#141a3d"/><rect y="${fb}" width="${W}" height="${H-fb}" fill="#141a3d"/><rect y="${fb+10}" width="${W}" height="4" fill="#fff" opacity=".7"/>`;
+  const tx=W*.55,tw=Math.min(260,W*.38);g+=`<rect x="${tx}" y="${fb-20}" width="${tw}" height="24" rx="12" fill="#fff"/><rect x="${tx}" y="${fb-8}" width="${tw}" height="5" fill="#ffd43b"/>`;
+  for(let i=0;i<6;i++)g+=`<rect x="${tx+22+i*tw/7.5}" y="${fb-16}" width="${tw/12}" height="6" rx="2" fill="#141a3d"/>`;
+  hero.innerHTML=g}
+if(hero){const heroRO=new ResizeObserver(drawHero);heroRO.observe(hero)}
+
+/* month selector (home) */
+if($('#monthBtns')){
+  const tour=t=>`<a class="rec" href="${/^https?:/.test(t[2])?t[2]:KL(t[2])}" rel="sponsored noopener" target="_blank"><span class="k">${/myrealt\.rip/.test(t[2])?'마이리얼트립':'투어·입장권'}</span><b>${t[0]}</b><span class="small muted">${t[1]}</span><span class="go">할인가 확인하고 구매하기 →</span></a>`;
+  const hotel=h=>`<a class="rec h" href="${h[3]}" rel="sponsored noopener" target="_blank"><span class="k">숙소 · Trip.com</span><b>${h[0]}</b><span class="small muted">${h[1]}</span><span class="go">할인가 확인하고 ${h[4]} 숙소 예약하기 →</span></a>`;
+  const show=i=>{const m=TN.months[i];
+    $$('#monthBtns button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===i));
+    $('#monthCard').innerHTML=`<h3>${m[0]}의 일본</h3><p style="margin:8px 0 0">${m[1]}</p><ul style="margin:10px 0 0;padding-left:18px">${m[2].map(x=>`<li>${x}</li>`).join('')}</ul>`;
+    $('#monthCities').innerHTML=m[3].map(k=>`<a href="region/${k}.html" style="display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none"><b>${TN.R[k].n}</b><span class="small muted nowrap">비행 ${TN.R[k].fly}</span></a>`).join('');
+    $('#monthRecTitle').textContent=`${m[0]} 추천 상품`;
+    $('#monthRec').innerHTML=m[3].map(k=>tour(TN.REC[k].t)).join('')+hotel(TN.REC[m[3][0]].h)};
+  $('#monthBtns').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.m)});
+  show(new Date().getMonth());
+}
+
+/* plan filter */
+if($('#planFilter')){
+  let D='all',W='all',RG='all';
+  const cards=()=>$$('#planList [data-days]');
+  const apply=()=>{let n=0;cards().forEach(p=>{const ok=(RG==='all'||p.dataset.region===RG)&&(D==='all'||p.dataset.days===D)&&(W==='all'||(p.dataset.who||'').split(' ').includes(W));p.hidden=!ok;if(ok)n++;});
+    const e=$('#planEmpty');if(e)e.hidden=n>0;
+    // 선택 가능한 버튼만 활성화
+    $$('#planFilter button').forEach(b=>{const k=b.dataset.k;if(k==='all'){b.disabled=false;return;}b.disabled=!cards().some(p=>(RG==='all'||p.dataset.region===RG)&&p.dataset.days===k);});
+    $$('#whoFilter button').forEach(b=>{const w=b.dataset.w;if(w==='all'){b.disabled=false;return;}b.disabled=!cards().some(p=>(RG==='all'||p.dataset.region===RG)&&(D==='all'||p.dataset.days===D)&&(p.dataset.who||'').split(' ').includes(w));});
+    const c=$('#planCount');if(c)c.textContent=n;};
+  const bind=(id,attr,set)=>{const el=$(id);if(!el)return;el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;set(b.dataset[attr]);$$(id+' button').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();});};
+  bind('#regionFilter','r',v=>{RG=v;D='all';W='all';$$('#planFilter button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k==='all'));$$('#whoFilter button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.w==='all'));});
+  bind('#planFilter','k',v=>{D=v;});
+  bind('#whoFilter','w',v=>{W=v;});
+  apply();
+}
+
+/* JR calculator */
+if($('#legs')){
+  const fares=TN.fares,defLegs=[[0,null],[3,null],[2,null]];
+  let legs=store.get('tn_legs',defLegs);if(!Array.isArray(legs)||legs.some(l=>!fares[l[0]]))legs=JSON.parse(JSON.stringify(defLegs));
+  const calc=()=>{const sum=legs.reduce((a,l)=>a+(l[1]==null?fares[l[0]][1]:+l[1]),0),pass=+$('#buyFrom').value,win=sum>pass,max=Math.max(sum,pass,1);
+    $('#verdict').style.borderColor=win?'var(--sea)':'var(--red)';
+    $('#verdict').innerHTML=`<div class="small muted">개별 승차권 합계</div><div class="big">${sum.toLocaleString()}엔</div><div class="bar"><i style="width:${sum/max*100}%"></i></div><div class="small muted">JR패스 7일권 ${pass.toLocaleString()}엔</div><div class="bar"><i style="width:${pass/max*100}%;background:var(--sea)"></i></div><p style="margin:10px 0 0"><b>${win?`JR패스가 ${(sum-pass).toLocaleString()}엔 이득`:`개별 구매가 ${(pass-sum).toLocaleString()}엔 저렴`}</b></p>`;
+    store.set('tn_legs',legs)};
+  const draw=()=>{$('#legs').innerHTML=legs.map((l,i)=>`<div class="leg"><select aria-label="구간 ${i+1}" data-i="${i}" class="lsel">${fares.map((f,j)=>`<option value="${j}" ${j===l[0]?'selected':''}>${f[0]}</option>`).join('')}</select><input aria-label="구간 ${i+1} 요금(엔)" data-i="${i}" class="lin" inputmode="numeric" value="${l[1]??fares[l[0]][1]}"><button type="button" data-i="${i}" class="ldel" aria-label="구간 ${i+1} 삭제">×</button></div>`).join('');calc()};
+  $('#legs').addEventListener('change',e=>{if(e.target.classList.contains('lsel')){legs[+e.target.dataset.i]=[+e.target.value,null];draw()}});
+  $('#legs').addEventListener('input',e=>{if(e.target.classList.contains('lin')){legs[+e.target.dataset.i][1]=+e.target.value.replace(/\D/g,'')||0;calc()}});
+  $('#legs').addEventListener('click',e=>{if(e.target.classList.contains('ldel')){legs.splice(+e.target.dataset.i,1);draw()}});
+  $('#addLeg').addEventListener('click',()=>{legs.push([0,null]);draw()});
+  $('#resetLeg').addEventListener('click',()=>{legs=JSON.parse(JSON.stringify(defLegs));draw()});
+  $('#buyFrom').addEventListener('change',calc);
+  draw();
+}
+
+/* checklist */
+if($('#checklist')){
+  let checked=store.get('tn_check',[]);if(!Array.isArray(checked))checked=[];
+  const sync=()=>{$$('#checklist input').forEach(c=>{const on=checked.includes(+c.dataset.i);c.checked=on;c.nextElementSibling.className=on?'done':''});$('#checkCount').textContent=`${checked.length}/${TN.items.length}`;store.set('tn_check',checked)};
+  $('#checklist').addEventListener('change',e=>{const i=+e.target.dataset.i;checked=e.target.checked?[...checked,i]:checked.filter(x=>x!==i);sync()});
+  $('#checkReset').addEventListener('click',()=>{checked=[];sync()});
+  sync();
+}
+}
+{
+const say=(t)=>{const m=document.querySelector('[data-copy-msg]');if(m)m.textContent=t};
+const copy=async(text)=>{try{await navigator.clipboard.writeText(text);say('복사했어요. 메모 앱에 붙여 넣으세요.')}catch(e){
+  const ta=document.createElement('textarea');ta.value=text;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');say('복사했어요. 메모 앱에 붙여 넣으세요.')}catch(e2){say('복사가 막혀 있어요. 화면을 길게 눌러 직접 복사해 주세요.')}ta.remove()}};
+document.addEventListener('click',e=>{
+  if(e.target.closest('[data-print]')){try{window.print()}catch(err){say('인쇄가 막혀 있어요. 브라우저 메뉴에서 인쇄를 눌러 주세요.')}}
+  if(e.target.closest('[data-copy-plan]')){const h=document.querySelector('h1').textContent.trim();
+    const days=[...document.querySelectorAll('article.plan .day')].map(d=>d.querySelector('h2,h3,h4').textContent.trim()+'\n'+[...d.querySelectorAll('.stop')].map(s=>'  '+s.querySelector('time').textContent+'  '+s.querySelector('span').textContent).join('\n')).join('\n\n');
+    const tip=document.querySelector('article.plan .tip');copy(`${h}\n\n${days}${tip?'\n\n'+tip.textContent.trim():''}\n\n출처: Japan Adviser ${location.href}`)}
+  if(e.target.closest('[data-copy-check]')){copy('일본 여행 준비 체크리스트\n\n'+[...document.querySelectorAll('#checklist label')].map(l=>(l.querySelector('input').checked?'[x] ':'[ ] ')+l.textContent.trim()).join('\n')+`\n\n출처: Japan Adviser ${location.href}`)}
+});
+{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+if($('#dealFilter')){
+  let R='all',C='all';
+  const apply=()=>{$$('.dcat[data-region]').forEach(sec=>{const okR=R==='all'||sec.dataset.region===R;let any=false;
+      sec.querySelectorAll('.rec').forEach(a=>{const ok=C==='all'||!a.dataset.cat||a.dataset.cat===C;a.hidden=!ok;if(ok&&a.dataset.cat)any=true;});
+      sec.hidden=!okR||(C!=='all'&&!any);});};
+  $('#dealFilter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;R=b.dataset.k;$$('#dealFilter button').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();});
+  $('#catFilter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;C=b.dataset.c;$$('#catFilter button').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();});
+  const h=location.hash.replace('#deal-','');if(h&&$('#deal-'+h)){const b=$(`#dealFilter button[data-k="${h}"]`);if(b)b.click();}
+}
+}
+}

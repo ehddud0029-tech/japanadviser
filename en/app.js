@@ -1,0 +1,110 @@
+/* Japan Adviser shared script */
+const TN={"months":[["January","The middle of winter. Snow in Hokkaido; Kyushu and Okinawa are relatively mild.",["Skiing & snowscapes in Hokkaido","A warm winter in Okinawa","New Year's first shrine visit (early January)"],["hokkaido","okinawa","kyushu"]],["February","Snow Festival season. Flights are relatively cheap this month.",["Sapporo Snow Festival (early February)","Otaru Snow Light Path","Shirakawa-go in snow"],["hokkaido","nagoya","kyushu"]],["March","From late in the month, cherry blossoms move up from the south.",["Cherry blossoms in Fukuoka & Tokyo (late month)","Graduation and spring-break crowds","Plum blossom spots"],["kyushu","tokyo","kansai"]],["April","Peak cherry blossom. Book your hotel early.",["Cherry blossoms in Kyoto and Tokyo (early month)","Mt Fuji and cherry blossoms","Golden Week crowds (end of month onwards)"],["kansai","tokyo","hokuriku"]],["May","A month of fresh green leaves. Avoid Golden Week (early in the month).",["Cherry blossoms in Hokkaido (early month)","Walks in Hakone & Kamakura","Kyoto Aoi Festival"],["tokyo","hokkaido","shikoku"]],["June","Rainy season. Plan mostly indoor activities and aim for hydrangea spots.",["Kamakura hydrangeas","Hokkaido has almost no rainy season","End of Okinawa's rainy season (late month)"],["hokkaido","tokyo","okinawa"]],["July","Full summer. Kyoto's Gion Matsuri runs all month.",["Kyoto Gion Festival","Furano lavender","Okinawa's sea"],["kansai","hokkaido","okinawa"]],["August","Fireworks and the Obon holidays. Hot and crowded.",["Fireworks around the country","Travel crowds during Obon (mid-month)","Escape the heat in Hokkaido"],["hokkaido","okinawa","tokyo"]],["September","It's typhoon season. Be sure to get travel insurance.",["Okinawa in late summer","Silver Week holidays","Moon-viewing events"],["tokyo","kansai","hiroshima"]],["October","Cooler weather, good for walking. Autumn leaves start in Hokkaido.",["Autumn leaves in Hokkaido","Halloween in Shibuya","Autumn food"],["hokkaido","tokyo","nagoya"]],["November","Autumn leaves in Kyoto and Tokyo. Most years they peak late in the month.",["Peak autumn leaves in Kyoto (late month)","Illuminations begin","New tax-free refund system takes effect"],["kansai","tokyo","hiroshima"]],["December","Illuminations and year-end shopping. Some places close from around the 29th.",["Tokyo illuminations","Sapporo White Illumination","Kanazawa snow crab season"],["tokyo","hokkaido","hokuriku"]]],"R":{"tokyo":{"n":"Tokyo area","fly":"About 2 hrs 20 min"},"kansai":{"n":"Osaka & Kyoto","fly":"About 1 hr 50 min"},"kyushu":{"n":"Fukuoka & Kyushu","fly":"About 1 hr 20 min"},"hokkaido":{"n":"Hokkaido","fly":"About 2 hrs 50 min"},"okinawa":{"n":"Okinawa","fly":"About 2 hrs 20 min"},"nagoya":{"n":"Nagoya & Takayama","fly":"About 2 hours"},"hiroshima":{"n":"Hiroshima","fly":"About 1 hr 30 min"},"hokuriku":{"n":"Kanazawa","fly":"About 1 hr 50 min"},"shikoku":{"n":"Shikoku","fly":"About 1 hr 40 min"}},"REC":{"tokyo":{"t":["Tokyo Disney Resort tickets","Date-specific Disneyland & DisneySea tickets","Tokyo Disney Resort"],"h":["Hotel Gracery Shinjuku","Kabukicho, the Godzilla Head hotel","Hotel Gracery Shinjuku","https://www.trip.com/hotels/list?city=228&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","Tokyo"]},"kansai":{"t":["Universal Studios Japan tickets","Super Nintendo World and Harry Potter; Express Pass sold separately","Universal Studios Japan"],"h":["Cross Hotel Osaka","Right next to Dotonbori","Cross Hotel Osaka","https://www.trip.com/hotels/list?city=219&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","Osaka"]},"kyushu":{"t":["Yufuin, Hita & Dazaifu bus tour (Indigo Travel)","7,720 reviews · rated 5.0 · Course A/B","https://myrealt.rip/1BoU308"],"h":["Dormy Inn Premium Hakata Canal City Mae","Natural hot-spring public bath, walk to Nakasu","Dormy Inn Premium Hakata Canal City","https://www.trip.com/hotels/list?city=248&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","Fukuoka"]},"hokkaido":{"t":["Biei & Furano day tour","From Sapporo: Blue Pond & snowfields","Biei Furano tour"],"h":["JR Tower Hotel Nikko Sapporo","Directly connected to Sapporo Station, high-floor views","JR Tower Hotel Nikko Sapporo","https://www.trip.com/hotels/list?city=641&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","Sapporo"]},"okinawa":{"t":["Churaumi Aquarium tickets","Whale shark tank","Okinawa Churaumi Aquarium"],"h":["Hilton Okinawa Chatan Resort","The sea in front of American Village","Hilton Okinawa Chatan Resort","https://www.trip.com/hotels/list?city=92573&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","Naha"]},"nagoya":{"t":["Shirakawa-go & Takayama bus tour","Day trip from Nagoya","Shirakawago Takayama tour"],"h":["Nagoya Marriott Associa","Right above Nagoya Station","Nagoya Marriott Associa","https://www.trip.com/hotels/list?city=360&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","Nagoya"]},"hiroshima":{"t":["Miyajima ferry & tours","Itsukushima Shrine, ropeway","Miyajima tour"],"h":["Sheraton Grand Hiroshima","Directly connected to Hiroshima Station","Sheraton Grand Hiroshima","https://www.trip.com/hotels/list?city=262&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","Hiroshima"]},"hokuriku":{"t":["Tateyama Kurobe Alpine Route","Spring snow-wall bus tour","Tateyama Kurobe Alpine Route"],"h":["Hyatt Centric Kanazawa","Kanazawa Station West Exit","Hyatt Centric Kanazawa","https://www.trip.com/hotels/list?city=3663&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","Kanazawa"]},"shikoku":{"t":["Naoshima ferry & museums","Chichu Art Museum requires advance reservations","Naoshima"],"h":["Dogo Onsen ryokan","A walk through the onsen town","Dogo Onsen ryokan","https://www.trip.com/hotels/list?city=1698&Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077","Matsuyama"]}},"fares":[["Tokyo–Kyoto (Hikari)",14170],["Tokyo–Shin-Osaka (Hikari)",14720],["Tokyo–Hiroshima (Hikari)",19760],["Shin-Osaka–Hiroshima",10790],["Hiroshima–Hakata",9310],["Tokyo–Sendai",11410],["Tokyo–Kanazawa",14380],["Kyoto–Nara (JR)",720],["Airport connections (Narita Express, etc.)",3000]],"items":["Check your passport validity and whether you need a visa","Visit Japan Register entry details on the Web","Book your flights (check the total including departure tax)","Hotel booking","eSIM or pocket Wi-Fi","Travel insurance","Get a transport IC card (Mobile Suica, etc.) ready","Yen cash + a card for overseas payments","Type A plug adapter (100V)","International Driving Permit if renting a car","Bring your passport for tax-free shopping","Save emergency contacts (below)"]};
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const TP=u=>u+(u.includes('?')?'&':'?')+'Allianceid=11318805&SID=335739587&trip_sub1=tabinote&trip_sub3=D21831077';
+const KL=q=>/car rental/i.test(q)?TP('https://www.trip.com/carhire/'):/airport transfer/i.test(q)?TP('https://www.trip.com/airport-transfers/'):/yufuin ryokan/i.test(q)?TP('https://www.trip.com/hotels/list?city=62275'):/ryokan/i.test(q)?TP('https://www.trip.com/hotels/'):TP('https://www.trip.com/things-to-do/list?keyword='+encodeURIComponent(q));
+const BK=q=>'https://www.booking.com/searchresults.ko.html?ss='+encodeURIComponent(q);
+
+/* table labels on phones */
+for(const c of $$('.stack td')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+
+/* hero */
+const hero=$('#heroSvg');
+function drawHero(){if(!hero||!hero.clientWidth)return;const W=hero.clientWidth,H=hero.clientHeight;let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+  let g=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26337f"/><stop offset="1" stop-color="#8d9be6"/></linearGradient><linearGradient id="snow" x1="0" y1="0" x2="1" y2="0"><stop offset=".5" stop-color="#fff"/><stop offset=".5" stop-color="#e9e3f2"/></linearGradient></defs><rect width="${W}" height="${H}" fill="url(#sky)"/><circle cx="${W*.78}" cy="${H*.32}" r="${Math.min(W,H)*.16}" fill="#ffd43b"/>`;
+  const fx=W*.42,fb=H*.78,fw=Math.max(W*.62,420),fh=H*.62;
+  g+=`<path d="M${fx-fw/2} ${fb} L${fx-fw*.07} ${fb-fh} Q${fx} ${fb-fh-8} ${fx+fw*.07} ${fb-fh} L${fx+fw/2} ${fb} Z" fill="#3b4796"/><path d="M${fx-fw/2} ${fb} L${fx} ${fb-fh-4} L${fx+fw/2} ${fb} Z" fill="#2a3478" opacity=".55"/>`;
+  g+=`<path d="M${fx-fw*.07} ${fb-fh} Q${fx} ${fb-fh-8} ${fx+fw*.07} ${fb-fh} L${fx+fw*.17} ${fb-fh*.68} L${fx+fw*.1} ${fb-fh*.72} L${fx+fw*.04} ${fb-fh*.64} L${fx-fw*.03} ${fb-fh*.73} L${fx-fw*.1} ${fb-fh*.66} L${fx-fw*.17} ${fb-fh*.68} Z" fill="url(#snow)"/>`;
+  for(let i=0;i<Math.ceil(W/38);i++){const x=i*38+r()*20,h=26+r()*30;g+=`<path d="M${x} ${fb+4} l14 ${-h} l14 ${h}z" fill="#1d5a63" opacity="${.75+r()*.25}"/>`}
+  const px=W*.13,pb=fb+6,pw=Math.min(90,W*.14);
+  for(let i=0;i<5;i++){const y=pb-i*pw*.42,w=pw*(1-i*.12);g+=`<rect x="${px-w*.32}" y="${y-pw*.3}" width="${w*.64}" height="${pw*.3}" fill="#ffd43b"/><path d="M${px-w/2} ${y-pw*.28} Q${px} ${y-pw*.42} ${px+w/2} ${y-pw*.28} L${px+w*.4} ${y-pw*.2} L${px-w*.4} ${y-pw*.2}Z" fill="#141a3d"/>`}
+  g+=`<rect x="${px-2}" y="${pb-5*pw*.42-pw*.4}" width="4" height="${pw*.4}" fill="#141a3d"/><rect y="${fb}" width="${W}" height="${H-fb}" fill="#141a3d"/><rect y="${fb+10}" width="${W}" height="4" fill="#fff" opacity=".7"/>`;
+  const tx=W*.55,tw=Math.min(260,W*.38);g+=`<rect x="${tx}" y="${fb-20}" width="${tw}" height="24" rx="12" fill="#fff"/><rect x="${tx}" y="${fb-8}" width="${tw}" height="5" fill="#ffd43b"/>`;
+  for(let i=0;i<6;i++)g+=`<rect x="${tx+22+i*tw/7.5}" y="${fb-16}" width="${tw/12}" height="6" rx="2" fill="#141a3d"/>`;
+  hero.innerHTML=g}
+if(hero){const heroRO=new ResizeObserver(drawHero);heroRO.observe(hero)}
+
+/* month selector (home) */
+if($('#monthBtns')){
+  const tour=t=>`<a class="rec" href="${/^https?:/.test(t[2])?t[2]:KL(t[2])}" rel="sponsored noopener" target="_blank"><span class="k">${/myrealt\.rip/.test(t[2])?'MyRealTrip':'Tours & tickets'}</span><b>${t[0]}</b><span class="small muted">${t[1]}</span><span class="go">Check the discounted price and buy →</span></a>`;
+  const hotel=h=>`<a class="rec h" href="${h[3]}" rel="sponsored noopener" target="_blank"><span class="k">Hotels · Trip.com</span><b>${h[0]}</b><span class="small muted">${h[1]}</span><span class="go">Check the discounted price and ${h[4]} Book a hotel →</span></a>`;
+  const show=i=>{const m=TN.months[i];
+    $$('#monthBtns button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===i));
+    $('#monthCard').innerHTML=`<h3>${m[0]} in Japan</h3><p style="margin:8px 0 0">${m[1]}</p><ul style="margin:10px 0 0;padding-left:18px">${m[2].map(x=>`<li>${x}</li>`).join('')}</ul>`;
+    $('#monthCities').innerHTML=m[3].map(k=>`<a href="region/${k}.html" style="display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none"><b>${TN.R[k].n}</b><span class="small muted nowrap">Flight ${TN.R[k].fly}</span></a>`).join('');
+    $('#monthRecTitle').textContent=`${m[0]} Recommended products`;
+    $('#monthRec').innerHTML=m[3].map(k=>tour(TN.REC[k].t)).join('')+hotel(TN.REC[m[3][0]].h)};
+  $('#monthBtns').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.m)});
+  show(new Date().getMonth());
+}
+
+/* plan filter */
+if($('#planFilter')){
+  let D='all',W='all',RG='all';
+  const cards=()=>$$('#planList [data-days]');
+  const apply=()=>{let n=0;cards().forEach(p=>{const ok=(RG==='all'||p.dataset.region===RG)&&(D==='all'||p.dataset.days===D)&&(W==='all'||(p.dataset.who||'').split(' ').includes(W));p.hidden=!ok;if(ok)n++;});
+    const e=$('#planEmpty');if(e)e.hidden=n>0;
+    // 선택 가능한 버튼만 활성화
+    $$('#planFilter button').forEach(b=>{const k=b.dataset.k;if(k==='all'){b.disabled=false;return;}b.disabled=!cards().some(p=>(RG==='all'||p.dataset.region===RG)&&p.dataset.days===k);});
+    $$('#whoFilter button').forEach(b=>{const w=b.dataset.w;if(w==='all'){b.disabled=false;return;}b.disabled=!cards().some(p=>(RG==='all'||p.dataset.region===RG)&&(D==='all'||p.dataset.days===D)&&(p.dataset.who||'').split(' ').includes(w));});
+    const c=$('#planCount');if(c)c.textContent=n;};
+  const bind=(id,attr,set)=>{const el=$(id);if(!el)return;el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;set(b.dataset[attr]);$$(id+' button').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();});};
+  bind('#regionFilter','r',v=>{RG=v;D='all';W='all';$$('#planFilter button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.k==='all'));$$('#whoFilter button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.w==='all'));});
+  bind('#planFilter','k',v=>{D=v;});
+  bind('#whoFilter','w',v=>{W=v;});
+  apply();
+}
+
+/* JR calculator */
+if($('#legs')){
+  const fares=TN.fares,defLegs=[[0,null],[3,null],[2,null]];
+  let legs=store.get('tn_legs',defLegs);if(!Array.isArray(legs)||legs.some(l=>!fares[l[0]]))legs=JSON.parse(JSON.stringify(defLegs));
+  const calc=()=>{const sum=legs.reduce((a,l)=>a+(l[1]==null?fares[l[0]][1]:+l[1]),0),pass=+$('#buyFrom').value,win=sum>pass,max=Math.max(sum,pass,1);
+    $('#verdict').style.borderColor=win?'var(--sea)':'var(--red)';
+    $('#verdict').innerHTML=`<div class="small muted">Total of single tickets</div><div class="big">${sum.toLocaleString()}Yen</div><div class="bar"><i style="width:${sum/max*100}%"></i></div><div class="small muted">JR Pass 7-day ${pass.toLocaleString()}Yen</div><div class="bar"><i style="width:${pass/max*100}%;background:var(--sea)"></i></div><p style="margin:10px 0 0"><b>${win?`JR패스가 ${(sum-pass).toLocaleString()}엔 이득`:`개별 구매가 ${(pass-sum).toLocaleString()}엔 저렴`}</b></p>`;
+    store.set('tn_legs',legs)};
+  const draw=()=>{$('#legs').innerHTML=legs.map((l,i)=>`<div class="leg"><select aria-label="Route ${i+1}" data-i="${i}" class="lsel">${fares.map((f,j)=>`<option value="${j}" ${j===l[0]?'selected':''}>${f[0]}</option>`).join('')}</select><input aria-label="Route ${i+1} Fare (yen)" data-i="${i}" class="lin" inputmode="numeric" value="${l[1]??fares[l[0]][1]}"><button type="button" data-i="${i}" class="ldel" aria-label="Route ${i+1} Delete">×</button></div>`).join('');calc()};
+  $('#legs').addEventListener('change',e=>{if(e.target.classList.contains('lsel')){legs[+e.target.dataset.i]=[+e.target.value,null];draw()}});
+  $('#legs').addEventListener('input',e=>{if(e.target.classList.contains('lin')){legs[+e.target.dataset.i][1]=+e.target.value.replace(/\D/g,'')||0;calc()}});
+  $('#legs').addEventListener('click',e=>{if(e.target.classList.contains('ldel')){legs.splice(+e.target.dataset.i,1);draw()}});
+  $('#addLeg').addEventListener('click',()=>{legs.push([0,null]);draw()});
+  $('#resetLeg').addEventListener('click',()=>{legs=JSON.parse(JSON.stringify(defLegs));draw()});
+  $('#buyFrom').addEventListener('change',calc);
+  draw();
+}
+
+/* checklist */
+if($('#checklist')){
+  let checked=store.get('tn_check',[]);if(!Array.isArray(checked))checked=[];
+  const sync=()=>{$$('#checklist input').forEach(c=>{const on=checked.includes(+c.dataset.i);c.checked=on;c.nextElementSibling.className=on?'done':''});$('#checkCount').textContent=`${checked.length}/${TN.items.length}`;store.set('tn_check',checked)};
+  $('#checklist').addEventListener('change',e=>{const i=+e.target.dataset.i;checked=e.target.checked?[...checked,i]:checked.filter(x=>x!==i);sync()});
+  $('#checkReset').addEventListener('click',()=>{checked=[];sync()});
+  sync();
+}
+}
+{
+const say=(t)=>{const m=document.querySelector('[data-copy-msg]');if(m)m.textContent=t};
+const copy=async(text)=>{try{await navigator.clipboard.writeText(text);say('Copied. Paste it into your notes app.')}catch(e){
+  const ta=document.createElement('textarea');ta.value=text;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();
+  try{document.execCommand('copy');say('Copied. Paste it into your notes app.')}catch(e2){say('Copying is blocked. Press and hold on the screen to copy it yourself.')}ta.remove()}};
+document.addEventListener('click',e=>{
+  if(e.target.closest('[data-print]')){try{window.print()}catch(err){say('Printing is blocked. Please use Print in your browser menu.')}}
+  if(e.target.closest('[data-copy-plan]')){const h=document.querySelector('h1').textContent.trim();
+    const days=[...document.querySelectorAll('article.plan .day')].map(d=>d.querySelector('h2,h3,h4').textContent.trim()+'\n'+[...d.querySelectorAll('.stop')].map(s=>'  '+s.querySelector('time').textContent+'  '+s.querySelector('span').textContent).join('\n')).join('\n\n');
+    const tip=document.querySelector('article.plan .tip');copy(`${h}\n\n${days}${tip?'\n\n'+tip.textContent.trim():''}\n\nSource: Japan Adviser ${location.href}`)}
+  if(e.target.closest('[data-copy-check]')){copy('Japan trip prep checklist\n\n'+[...document.querySelectorAll('#checklist label')].map(l=>(l.querySelector('input').checked?'[x] ':'[ ] ')+l.textContent.trim()).join('\n')+`\n\nSource: Japan Adviser ${location.href}`)}
+});
+{const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+if($('#dealFilter')){
+  let R='all',C='all';
+  const apply=()=>{$$('.dcat[data-region]').forEach(sec=>{const okR=R==='all'||sec.dataset.region===R;let any=false;
+      sec.querySelectorAll('.rec').forEach(a=>{const ok=C==='all'||!a.dataset.cat||a.dataset.cat===C;a.hidden=!ok;if(ok&&a.dataset.cat)any=true;});
+      sec.hidden=!okR||(C!=='all'&&!any);});};
+  $('#dealFilter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;R=b.dataset.k;$$('#dealFilter button').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();});
+  $('#catFilter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;C=b.dataset.c;$$('#catFilter button').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();});
+  const h=location.hash.replace('#deal-','');if(h&&$('#deal-'+h)){const b=$(`#dealFilter button[data-k="${h}"]`);if(b)b.click();}
+}
+}
+}

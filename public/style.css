@@ -279,3 +279,4 @@ article.city:nth-child(5n+5) .art svg>rect:first-of-type{fill:#1f6fa8}
 
 .rec .hot{display:inline-block;align-self:flex-start;margin-top:6px;font-size:12px;font-weight:700;color:#b4232a;background:#fdecec;border-radius:999px;padding:2px 8px}
 .sos h3 a,.sos a{color:var(--hl)}
+.rnav{margin-top:16px}.rnav a{padding:9px 14px;text-decoration:none;color:inherit}.rnav a[aria-current=page]{background:var(--deep);color:#fff;border-color:var(--deep);font-weight:700}

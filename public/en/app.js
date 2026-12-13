@@ -97,14 +97,14 @@ document.addEventListener('click',e=>{
   if(e.target.closest('[data-copy-check]')){copy('Japan trip prep checklist\n\n'+[...document.querySelectorAll('#checklist label')].map(l=>(l.querySelector('input').checked?'[x] ':'[ ] ')+l.textContent.trim()).join('\n')+`\n\nSource: Japan Adviser ${location.href}`)}
 });
 {const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-if($('#dealFilter')){
+if($('#catFilter')){
   let R='all',C='all';
   const apply=()=>{$$('.dcat[data-region]').forEach(sec=>{const okR=R==='all'||sec.dataset.region===R;let any=false;
       sec.querySelectorAll('.rec').forEach(a=>{const ok=C==='all'||!a.dataset.cat||a.dataset.cat===C;a.hidden=!ok;if(ok&&a.dataset.cat)any=true;});
       sec.hidden=!okR||(C!=='all'&&!any);});};
-  $('#dealFilter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;R=b.dataset.k;$$('#dealFilter button').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();});
+  if($('#dealFilter'))$('#dealFilter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;R=b.dataset.k;$$('#dealFilter button').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();});
   $('#catFilter').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;C=b.dataset.c;$$('#catFilter button').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();});
-  const h=location.hash.replace('#deal-','');if(h&&$('#deal-'+h)){const b=$(`#dealFilter button[data-k="${h}"]`);if(b)b.click();}
+  const h=location.hash.replace('#deal-','');if(h&&$('#deal-'+h)&&$('#dealFilter')){const b=$(`#dealFilter button[data-k="${h}"]`);if(b)b.click();}
 }
 }
 }

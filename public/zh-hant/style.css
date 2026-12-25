@@ -326,3 +326,7 @@ a.rec.h:not([rel~="sponsored"]){border-color:color-mix(in srgb,var(--sea) 55%,va
 /* 배경 격자 제거 */
 body{background-image:none}
 .hero{background-image:none}
+/* unified full border on every card (all pages) */
+a.rec,a.rec[rel~="sponsored"],a.rec:not([rel~="sponsored"]){border:2px solid color-mix(in srgb,var(--red) 55%,var(--line))!important;border-top:5px solid var(--red)!important;border-radius:16px;box-shadow:0 2px 0 color-mix(in srgb,var(--red) 18%,transparent)}
+a.rec.h,a.rec.h[rel~="sponsored"],a.rec.h:not([rel~="sponsored"]){border-color:color-mix(in srgb,var(--sea) 55%,var(--line))!important;border-top-color:var(--sea)!important;box-shadow:0 2px 0 color-mix(in srgb,var(--sea) 18%,transparent)}
+a.rec.c,a.rec.c[rel~="sponsored"],a.rec.c:not([rel~="sponsored"]){border-color:color-mix(in srgb,#d9a400 55%,var(--line))!important;border-top-color:#d9a400!important}

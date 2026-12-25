@@ -317,3 +317,6 @@ article.city:nth-child(5n+5) .art svg>rect:first-of-type{fill:#1f6fa8}
 .wban{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:12px 0 4px;padding:14px 16px;border-radius:14px;background:linear-gradient(90deg,#1f3b5c,#2f6f8f);color:#fff;text-decoration:none}
 .wban b{font-size:16px}.wban span{font-size:13px;opacity:.9}.wban i{font-style:normal;font-weight:700;margin-left:auto}
 #wf .pill[aria-pressed="true"]{background:#1f3b5c;color:#fff}
+.recs+.recs{margin-top:16px!important}
+.dcat .recs{row-gap:16px}
+.wban.sk{background:linear-gradient(90deg,#b0456b,#e07a9a)}

@@ -121,3 +121,10 @@ document.addEventListener('submit',function(e){var f=e.target;if(!f.classList||!
 document.querySelectorAll('iframe.mrtf[data-src]').forEach(function(f){var w=Math.round(f.parentNode.clientWidth)||680;w=Math.max(300,Math.min(1400,w));f.width=w;f.src=f.dataset.src.replace('width=W','width='+w);f.removeAttribute('data-src')});
 window.addEventListener('message',function(e){if(e.origin!=='https://ads-partners.myrealtrip.com')return;var d=e.data||{};if(d.type!=='mrt-widget-resize')return;document.querySelectorAll('iframe.mrtf').forEach(function(f){if(f.contentWindow!==e.source)return;if(!d.height){var w=f.closest('.mrtb');if(w)w.style.display='none';return}f.style.height=d.height+'px'})});
 })();
+
+/* winter calendar: status + filter */
+(function(){var L=document.querySelector('.wlist');if(!L)return;var t=new Date();var td=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);
+var past=[];L.querySelectorAll('.wev').forEach(function(a){var st=a.dataset.st,s=a.dataset.s,e=a.dataset.e,b=a.querySelector('.wstat');if(st==='last'){b.textContent='2027 일정 발표 대기';return}
+if(td>e){b.textContent='종료';b.className='wstat off';a.classList.add('past');past.push(a)}else if(td>=s){b.textContent='진행 중';b.className='wstat on'}else{var n=Math.round((new Date(s)-new Date(td))/864e5);b.textContent='D-'+n}});
+past.forEach(function(a){L.appendChild(a)});
+var F=document.getElementById('wf');if(F)F.addEventListener('click',function(ev){var x=ev.target.closest('button');if(!x)return;F.querySelectorAll('button').forEach(function(y){y.setAttribute('aria-pressed',y===x)});var c=x.dataset.c;L.querySelectorAll('.wev').forEach(function(a){a.style.display=(c==='all'||a.dataset.cat===c)?'':'none'})});})();

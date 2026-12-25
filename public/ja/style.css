@@ -303,3 +303,17 @@ article.city:nth-child(5n+5) .art svg>rect:first-of-type{fill:#1f6fa8}
 .mrtb{margin:14px 0 8px}.mrtb .mrth{margin:0 0 6px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.mrtb .mrth b{font-size:15.5px}.mrtb .mrth span{font-size:12px;color:#6b6259}
 .mrtf{display:block;border:0;width:100%;height:200px;border-radius:12px;background:#fff}
 @media(max-width:700px){.sbox{padding:12px}.sbr{grid-template-columns:1fr 1fr 68px;gap:6px}.sbc{grid-column:1/3;grid-row:1}.sbg{grid-column:3;grid-row:1}.sbr>label:nth-child(2){grid-column:1;grid-row:2}.sbr>label:nth-child(3){grid-column:2;grid-row:2}.sbox button{grid-column:3;grid-row:2;height:40px;padding:0 6px;font-size:14px}.sbf select,.sbf input{height:40px;padding:0 8px;font-size:14px}}
+.wlist{display:grid;gap:16px;margin-top:18px}
+.wev{border:1px solid #e5e0d8;border-radius:16px;padding:18px 20px;background:#fff}
+.wev h2{font-size:22px;margin:6px 0 0}.wev ul{margin:8px 0 0;padding-left:18px}.wev li{margin:3px 0}
+.wtop{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.wcat{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:#eef2f7;color:#2f4f6f}
+.wcat.c-fire{background:#fdecea;color:#b3261e}.wcat.c-snow{background:#e8f1fb;color:#1f5fa8}.wcat.c-light{background:#fff4d6;color:#8a5a00}
+.wstat{font-size:12.5px;font-weight:700;color:#287dfa}.wstat.on{color:#0a7a3c}.wstat.off{color:#888}
+.wtag{font-size:11px;font-weight:700;padding:2px 6px;border-radius:6px;background:#fff4d6;color:#8a5a00}
+.wtip{margin-top:10px;padding:10px 12px;border-radius:10px;background:#f6f3ee}
+.wev .wl{margin-top:12px}
+.wev.past{opacity:.55}
+.wban{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:12px 0 4px;padding:14px 16px;border-radius:14px;background:linear-gradient(90deg,#1f3b5c,#2f6f8f);color:#fff;text-decoration:none}
+.wban b{font-size:16px}.wban span{font-size:13px;opacity:.9}.wban i{font-style:normal;font-weight:700;margin-left:auto}
+#wf .pill[aria-pressed="true"]{background:#1f3b5c;color:#fff}

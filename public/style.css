@@ -360,3 +360,4 @@ a.sbuy .sbt small{color:var(--soft)!important}
 a.sbuy .sgo{color:var(--redink)!important}
 
 .rec .ph .pn{position:absolute;left:10px;top:10px;font-size:12px;font-weight:800;line-height:1;padding:6px 10px;border-radius:999px;color:#fff;background:rgba(0,0,0,.6);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.recs.cafes.c3{grid-template-columns:repeat(3,minmax(0,1fr))}.recs.cafes.c4{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}.recs.cafes.c5{grid-template-columns:repeat(5,minmax(0,1fr))}

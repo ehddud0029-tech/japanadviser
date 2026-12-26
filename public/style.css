@@ -355,3 +355,6 @@ a.sbuy .sbt b{font-size:14px}a.sbuy .sbt small{font-size:12px;color:var(--muted,
 a.sbuy .sgo{flex:none;font-size:12px;font-weight:700;color:var(--redink,#c0392b);white-space:nowrap}
 @media(max-width:560px){a.sbuy{flex-wrap:wrap}a.sbuy .sgo{width:100%;text-align:right}}
 .stop .sblist{grid-column:2}
+a.sbuy{background:#fff!important;color:#1b1b1f!important}
+a.sbuy .sbt small{color:#5b5b66!important}
+a.sbuy .sgo{color:#b4232c!important}

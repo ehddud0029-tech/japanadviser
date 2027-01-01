@@ -40,6 +40,9 @@ if($('#monthBtns')){
   show(new Date().getMonth());
 }
 
+/* portal home: monthly temps */
+if($('#ptTemp')){const setM=M=>{$$('[data-tm]').forEach(e=>{const on=+e.dataset.tm===M;e.classList.toggle('on',on);if(e.tagName==='BUTTON')e.setAttribute('aria-pressed',on)})};setM(new Date().getMonth());$('#ptTemp').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setM(+b.dataset.tm)})}
+
 /* plan filter */
 if($('#planFilter')){
   let D='all',W='all',RG='all';

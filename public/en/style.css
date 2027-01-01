@@ -542,3 +542,4 @@ main.sub{background:var(--panel);padding-bottom:8px}
 .pcard .recs:has(>.rec:nth-child(5):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
 @container (min-width:760px){.pcard .recs:has(>.rec:nth-child(5):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}.pcard .areas:has(>:nth-child(8):last-child),.pcard .areas:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}}
 @container (max-width:560px){.pcard #manners{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pcard #manners .card{padding:12px}.pcard #manners p{font-size:13px}}
+.pcard .dcat{grid-template-columns:minmax(0,1fr)!important;gap:8px}

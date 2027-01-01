@@ -452,3 +452,15 @@ a.sbuy .sgo{color:var(--redink)!important}
 .top .allm[open]{flex:0 0 100%;width:100%}
 .top .allm[open]{display:block}.top .allm[open]>summary{width:max-content;margin-left:auto}.top .allg{width:100%}
 .top .allg{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+/* header: one-row nav on desktop */
+@media(min-width:1001px){
+ .top .allm{order:1;margin-left:auto}
+ .top .allm+.langs,.top .langs{margin-left:10px}
+ .top .tabs,.top:has(.langs) .tabs{order:2;flex:1 1 100%;flex-wrap:nowrap;justify-content:space-between;gap:0}
+ .top .tabs a,.top .tabs a:hover{padding:0 8px;font-size:14.5px;gap:6px}
+ .top .allm[open]{order:3}
+}
+@media(min-width:1001px) and (max-width:1199px){
+ .top .tabs a svg{display:none}
+ .top .tabs a,.top .tabs a:hover{padding:0 7px;font-size:14px}
+}

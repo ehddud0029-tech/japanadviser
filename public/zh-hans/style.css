@@ -450,3 +450,4 @@ a.sbuy .sgo{color:var(--redink)!important}
 .top .allm{margin-top:0;border:0;border-radius:0;padding:0}
 .pt-mon button{padding:0;white-space:nowrap;font-size:12.5px}
 .top .allm[open]{flex:0 0 100%;width:100%}
+.top .allm[open]{display:block}.top .allm[open]>summary{width:max-content;margin-left:auto}.top .allg{width:100%}

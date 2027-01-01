@@ -35,7 +35,7 @@ if($('#monthBtns')){
     $('#monthCard').innerHTML=`<h3>${m[0]}の日本</h3><p style="margin:8px 0 0">${m[1]}</p><ul style="margin:10px 0 0;padding-left:18px">${m[2].map(x=>`<li>${x}</li>`).join('')}</ul>`;
     $('#monthCities').innerHTML=m[3].map(k=>`<a href="region/${k}.html" style="display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none"><b>${TN.R[k].n}</b><span class="small muted nowrap">フライト ${TN.R[k].fly}</span></a>`).join('');
     $('#monthRecTitle').textContent=`${m[0]} おすすめ商品`;
-    $('#monthRec').innerHTML=m[3].map(k=>tour(TN.REC[k].t)).join('')+hotel(TN.REC[m[3][0]].h)};
+    const mr=$$('#monthRec [data-mr]');if(mr.length)mr.forEach(g=>g.hidden=+g.dataset.mr!==i);else $('#monthRec').innerHTML=m[3].map(k=>tour(TN.REC[k].t)).join('')+hotel(TN.REC[m[3][0]].h)};
   $('#monthBtns').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.m)});
   show(new Date().getMonth());
 }

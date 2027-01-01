@@ -419,3 +419,9 @@ a.sbuy .sgo{color:var(--redink)!important}
 .pt-cal{display:flex;flex-direction:column;gap:8px;margin-top:10px}
 .pt-cal a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px;background:var(--panel);color:var(--ink);text-decoration:none;font-size:15px}
 @media(max-width:640px){.pt-box{padding:18px}.pt-tag{flex-basis:100%}.pt-box>h2,.pt-box .rechead h2,.pt-topics h2{font-size:21px}}
+
+.pt-box{container-type:inline-size}
+.pt-box .recs{grid-template-columns:repeat(2,minmax(0,1fr))}
+@container (min-width:760px){.pt-box .recs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@container (max-width:440px){.pt-box .recs{grid-template-columns:minmax(0,1fr)}}
+#monthRec [hidden]{display:none!important}

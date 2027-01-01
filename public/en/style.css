@@ -423,7 +423,7 @@ a.sbuy .sgo{color:var(--redink)!important}
 .pt-box{container-type:inline-size}
 .pt-box .recs{grid-template-columns:repeat(2,minmax(0,1fr))}
 @container (min-width:760px){.pt-box .recs{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@container (max-width:440px){.pt-box .recs{grid-template-columns:minmax(0,1fr)}}
+@container (max-width:440px){.pt-box .recs{gap:10px}.pt-box .recs>:last-child:nth-child(odd){grid-column:1/-1}.pt-box .recs .rec{font-size:14px}}
 #monthRec [hidden]{display:none!important}
 
 /* header nav: portal style (icon + text) */

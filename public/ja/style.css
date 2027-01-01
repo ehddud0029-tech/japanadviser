@@ -493,3 +493,4 @@ a.sbuy .sgo{color:var(--redink)!important}
 #swf:checked~.sbox:not(.fbox){display:none}
 .fbr{grid-template-columns:1.1fr 1fr 1fr 1fr .55fr auto}
 @media(max-width:700px){.fbr{grid-template-columns:1fr 1fr}.fbr>label{grid-column:auto!important;grid-row:auto!important}.fbr button{grid-column:1/-1!important;grid-row:auto!important;height:42px}}
+.sw,.pt-news{position:relative}.pt-r{top:0;left:0;margin:0;pointer-events:none}

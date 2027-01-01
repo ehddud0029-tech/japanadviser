@@ -494,3 +494,15 @@ a.sbuy .sgo{color:var(--redink)!important}
 .fbr{grid-template-columns:1.1fr 1fr 1fr 1fr .55fr auto}
 @media(max-width:700px){.fbr{grid-template-columns:1fr 1fr}.fbr>label{grid-column:auto!important;grid-row:auto!important}.fbr button{grid-column:1/-1!important;grid-row:auto!important;height:42px}}
 .sw,.pt-news{position:relative}.pt-r{top:0;left:0;margin:0;pointer-events:none}
+/* mobile: collapsible grid menu */
+.mnt,.mnav{display:none}
+@media(max-width:1000px){
+ .top{position:relative}
+ .mnt{display:block;position:absolute;top:0;left:0;width:1px;height:1px;opacity:0;margin:0;pointer-events:none}
+ .top .logo{grid-column:1/4;order:-3}
+ .mnav{display:flex;order:-3;grid-column:4;align-items:center;justify-content:center;gap:6px;min-height:44px;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:14px;font-weight:700;cursor:pointer;align-self:center}
+ .mnav .mc{display:none}
+ .mnt:checked+.mnav .mo{display:none}.mnt:checked+.mnav .mc{display:inline}
+ .mnt:focus-visible+.mnav{outline:2px solid var(--red);outline-offset:2px}
+ .mnt:not(:checked)~.tabs a,.mnt:not(:checked)~.allm{display:none}
+}

@@ -136,3 +136,48 @@ var F=document.getElementById('wf');if(F)F.addEventListener('click',function(ev)
 (function(){var L=document.querySelectorAll('.skr');if(!L.length)return;var t=new Date();var td=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);
 L.forEach(function(a){var b=a.dataset.b,f=a.dataset.f,x=a.querySelector('.wstat');var fe=new Date(new Date(f).getTime()+6*864e5).toISOString().slice(0,10);
 if(td<b){x.textContent='開花まで D-'+Math.round((new Date(b)-new Date(td))/864e5)}else if(td<f){x.textContent='開花予想時期';x.className='wstat on'}else if(td<=fe){x.textContent='満開予想時期';x.className='wstat on'}else{x.textContent='予想時期を過ぎました';x.className='wstat off';a.classList.add('past')}})})();
+
+/* header search (menu + area links already on the page) */
+(function(){var f=document.querySelector('.gn-srch'),box=document.querySelector('.gn-res');if(!f||!box)return;var q=f.querySelector('input');
+var seen={},L=[];document.querySelectorAll('header.top .tabs a, header.top .allg a, header.top .gn-idx a').forEach(function(a){var h=a.getAttribute('href');if(!h||seen[h])return;seen[h]=1;L.push({h:h,t:a.textContent.trim(),k:((a.dataset.k||'')+' '+a.textContent).toLowerCase()})});
+function norm(s){return s.toLowerCase().replace(/\s+/g,'')}
+function run(){var v=norm(q.value);box.innerHTML='';if(!v){box.hidden=true;return[]}var r=L.filter(function(x){return norm(x.k).indexOf(v)>=0}).slice(0,8);
+if(!r.length){var p=document.createElement('p');p.className='gn-none';p.textContent='見つかりませんでした。「すべてのサービス」から探してください。';box.appendChild(p)}
+r.forEach(function(x){var a=document.createElement('a');a.href=x.h;a.textContent=x.t;box.appendChild(a)});box.hidden=false;return r}
+q.addEventListener('input',run);f.addEventListener('submit',function(e){e.preventDefault();var r=run();if(r.length)location.href=r[0].h});
+document.addEventListener('click',function(e){if(!f.parentNode.contains(e.target))box.hidden=true});
+q.addEventListener('keydown',function(e){if(e.key==='Escape'){box.hidden=true}})})();
+/* Go Nihon 홈: 탭 + 페이지 넘김 */
+document.querySelectorAll('.gx-tab,.gx-b').forEach(b=>{const g=b.querySelector('[data-gn]');if(!g)return;const n=+g.dataset.gn,items=[...g.children],btns=[...b.querySelectorAll('.gx-tabs button')],pl=b.querySelector('.gx-pl');let k=btns.length?btns[0].dataset.gt:null,p=0;
+ const cur=()=>items.filter(x=>!k||x.dataset.gk===k);
+ const draw=()=>{const L=cur(),t=Math.max(1,Math.ceil(L.length/n));p=Math.min(Math.max(p,0),t-1);items.forEach(x=>x.hidden=true);L.slice(p*n,p*n+n).forEach(x=>x.hidden=false);
+  const lb=btns.find(x=>x.dataset.gt===k);if(pl){pl.querySelector('b').textContent=lb?lb.textContent:'';pl.querySelector('i').textContent=`${p+1} / ${t}`}
+  b.querySelector('.gx-prev').disabled=p===0;b.querySelector('.gx-next').disabled=p>=t-1;b.querySelector('.gx-pg').hidden=t<2&&!b.querySelector('.gx-mo');b.classList.add('gx-on')};
+ btns.forEach(x=>x.addEventListener('click',()=>{k=x.dataset.gt;p=0;btns.forEach(y=>y.setAttribute('aria-pressed',y===x));draw()}));
+ b.querySelector('.gx-prev').addEventListener('click',()=>{p--;draw()});b.querySelector('.gx-next').addEventListener('click',()=>{p++;draw()});draw()});
+if(document.getElementById('gxDD')){const t=new Date();t.setHours(0,0,0,0);const up=[];document.querySelectorAll('#gxDD li').forEach(li=>{const s=new Date(li.dataset.s+'T00:00'),e=new Date(li.dataset.e+'T00:00');if(e<t){li.hidden=true;return}up.push(li);const d=Math.round((s-t)/864e5);li.querySelector('i').textContent=d>0?'D-'+d:d===0?'D-DAY':'ON'});
+ const N=3,btn=document.getElementById('gxDDm');let open=false;const draw=()=>{up.forEach((li,i)=>li.hidden=!open&&i>=N);if(btn){btn.hidden=up.length<=N;btn.setAttribute('aria-expanded',open)}document.getElementById('gxDD').classList.add('js')};if(btn)btn.addEventListener('click',()=>{open=!open;draw()});draw()}
+/* 메뉴 페이지: 카드가 많은 목록은 8개씩 넘겨 보기 */
+document.querySelectorAll('main.sub .pcard .recs').forEach(g=>{const items=[...g.children].filter(x=>x.matches('a,div'));const n=8;if(items.length<=n+2)return;const t=Math.ceil(items.length/n);let p=0;
+ const pg=document.createElement('div');pg.className='gx-pg';pg.innerHTML='<button type="button" class="gx-prev" aria-label="前へ"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button><span class="gx-pl"><i></i></span><button type="button" class="gx-next" aria-label="次へ"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>';
+ g.after(pg);const draw=()=>{items.forEach((x,i)=>x.hidden=Math.floor(i/n)!==p);pg.querySelector('i').textContent=`${p+1} / ${t}`;pg.querySelector('.gx-prev').disabled=!p;pg.querySelector('.gx-next').disabled=p>=t-1};
+ pg.querySelector('.gx-prev').onclick=()=>{p--;draw()};pg.querySelector('.gx-next').onclick=()=>{p++;draw()};draw()});
+/* 숙박: 지역 탭을 누르면 그 지역 칸만 보여 줌 (스크롤 이동 대신) */
+document.querySelectorAll('nav.gx-rtabs[data-panel]').forEach(nav=>{const tabs=[...nav.querySelectorAll('a[href^="#"]')];const ids=tabs.map(a=>a.getAttribute('href').slice(1)).filter(x=>x!=='all');
+ const secs=ids.map(id=>{const h=document.getElementById(id);return h&&h.closest('.pcard')}).filter(Boolean);
+ const secOf=id=>{const el=id&&document.getElementById(id);const c=el&&el.closest('.pcard');return secs.indexOf(c)};
+ const show=id=>{const k=id==='all'?-1:secOf(id);const all=k<0;secs.forEach((s,i)=>s.hidden=!all&&i!==k);tabs.forEach((a,i)=>{const on=all?i===0:a.getAttribute('href')==='#'+ids[k];on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});const rk=all?'all':(tabs.find(a=>a.getAttribute('href')==='#'+ids[k])||{}).dataset;const key=all?'all':(rk&&rk.rk)||'all';document.querySelectorAll('.gx-recs ul[data-rk]').forEach(u=>u.hidden=u.dataset.rk!==key);const mo=document.querySelector('.gx-recs .gx-more');if(mo){mo.dataset.base=mo.dataset.base||mo.getAttribute('href');mo.setAttribute('href',key==='all'?mo.dataset.base:mo.dataset.base.replace(/deals\.html$/,'deals/'+key+'.html'))}return !all};
+ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const id=a.getAttribute('href').slice(1);if(id!=='all'&&secOf(id)<0)return;e.preventDefault();const one=show(id);history.replaceState(null,'',one?'#'+id:location.pathname+location.search);nav.scrollIntoView({block:'nearest',behavior:'smooth'})});
+ const init=()=>show(location.hash.slice(1)||'all');init();addEventListener('load',()=>setTimeout(init,0))});
+/* 홈: 클룩 숙소 프로모션 팝업 (닫으면 이번 방문 동안, '今日は表示しない'는 24시간 숨김) */
+(()=>{const p=document.getElementById('kpop');if(!p)return;const K='ja_kpop_until';let until=0,seen=false;
+ try{until=+localStorage.getItem(K)||0;seen=sessionStorage.getItem(K)==='1'}catch(e){}
+ if(until>Date.now()||seen)return;
+ const open=()=>{p.classList.add('on');p.setAttribute('aria-hidden','false');document.documentElement.classList.add('kpop-lock');const x=p.querySelector('.kpop-x');x&&x.focus()};
+ const close=(day)=>{p.classList.remove('on');p.setAttribute('aria-hidden','true');document.documentElement.classList.remove('kpop-lock');try{sessionStorage.setItem(K,'1');if(day)localStorage.setItem(K,String(Date.now()+864e5))}catch(e){}};
+ p.addEventListener('click',e=>{if(e.target.closest('[data-kclose]'))close(false);if(e.target.closest('.kpop-day'))close(true)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&p.classList.contains('on'))close(false)});
+ /* 위젯이 실제로 뜬 뒤에만 팝업을 연다 (빈 팝업 방지) */
+ /* 화면을 조금 내린 뒤(300px 이상)에, 위젯이 실제로 뜬 경우에만 연다 */
+ let ready=false,done=false;const go=()=>{if(done||!ready||scrollY<300)return;done=true;removeEventListener('scroll',go);setTimeout(open,300)};
+ addEventListener('scroll',go,{passive:true});let t=0;const w=setInterval(()=>{t+=400;if(p.querySelector('.kpop-w iframe')){clearInterval(w);ready=true;go()}else if(t>15000)clearInterval(w)},400)})();
